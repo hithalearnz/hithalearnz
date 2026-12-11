@@ -1,150 +1,259 @@
-<!-- ==================== HEADER ==================== -->
+\<!-- ═══════════════════════ HERO SECTION ═══════════════════════ -->
 
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:7C3AED&height=220&section=header&text=Harshitha%20Venkatesh&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:090E2B,45:1D4ED8,100:7C3AED&text=HARSHITHA%20VENKATESH&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL%20STACK%20DEVELOPER&descSize=15&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:090E2B,45:1D4ED8,100:7C3AED\&text=HARSHITHA%20VENKATESH\&fontSize=42\&fontColor=FFFFFF\&fontAlignY=38\&desc=SOFTWARE%20ENGINEER%20%7C%20FULL%20STACK%20DEVELOPER\&descSize=15\&descAlignY=58\&animation=fadeIn)"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Software+Engineer;Full+Stack+Developer;Blockchain+%26+Fintech+Builder;React+%7C+Spring+Boot+%7C+Node.js"/>
+\<br/>
 
-<p>
-  <a href="mailto:harshitha.v179@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://linkedin.com/in/harshithavk">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/hithalearnz">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=750&lines=Building+Scalable+Software+Systems;Engineering+Backend+%26+Fintech+Solutions;Turning+Ideas+Into+Real+World+Applications;Java+%7C+Python+%7C+React+%7C+Spring+Boot](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=2800\&pause=900\&color=60A5FA\&center=true\&vCenter=true\&width=750\&lines=Building+Scalable+Software+Systems;Engineering+Backend+%26+Fintech+Solutions;Turning+Ideas+Into+Real+World+Applications;Java+%7C+Python+%7C+React+%7C+Spring+Boot)"/>
 
-<img src="https://komarev.com/ghpvc/?username=hithalearnz&label=Profile%20Views&color=2563EB&style=flat-square"/>
+\<br/>\<br/>
 
-</div>
+\<a href="mailto\:hithawork1116\@gmail.com">
+\<img src="[https://img.shields.io/badge/LET](https://img.shields.io/badge/LET)'S%20TALK-2563EB?style=for-the-badge&logo=gmail&logoColor=white"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/harshithaswe](https://www.linkedin.com/in/harshithaswe)">
+\<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+\<a href="[https://github.com/hithalearnz](https://github.com/hithalearnz)">
+\<img src="[https://img.shields.io/badge/GITHUB-18181B?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-18181B?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
 
----
+\<br/>\<br/>
 
-# 👋 About Me
+\<img src="[https://komarev.com/ghpvc/?username=hithalearnz&label=PROFILE+VIEWS&color=6366F1&style=for-the-badge](https://komarev.com/ghpvc/?username=hithalearnz\&label=PROFILE+VIEWS\&color=6366F1\&style=for-the-badge)"/>
 
-I'm **Harshitha**, a Software Engineer from **Bengaluru, India** passionate about building scalable fintech and blockchain products.
-
-- 💳 Built a **Production Payment Processing System**
-- ⛓️ Contributed to a live **Ethereum ERC-20 ecosystem**
-- 🚀 Full Stack Developer specializing in React, Spring Boot & Node.js
-- 🌱 Currently learning **System Design & Advanced React**
-- 🎯 Open to **Software Engineer / Full Stack Developer** opportunities
+\</div>
 
 ---
 
-# ⚡ Tech Stack
+\<!-- ═══════════════════════ ABOUT ═══════════════════════ -->
 
-### Languages
+## ✦ 01 — THE DEVELOPER BEHIND THE CODE
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+\<img align="right" width="280" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=hithalearnz&layout=donut&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=hithalearnz\&layout=donut\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)"/>
 
-### Frontend
+Hello! I'm **Harshitha Venkatesh**, a Software Engineer from Bengaluru, India.
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css)
+I enjoy engineering applications that solve real-world problems, designing reliable backend systems and building seamless user experiences.
 
-### Backend
+My journey involves working across fintech, payment processing, recruitment platforms, AI-powered document verification and blockchain applications.
 
-![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
+**What drives me:**
 
-### Database
+- Building scalable backend architectures.
+- Developing full-stack applications.
+- Solving engineering problems through clean code.
+- Exploring distributed systems and system design.
+- Learning continuously and building meaningful products.
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-
-### Blockchain
-
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum)
-![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=ethereum&logoColor=black)
-![Ethers.js](https://img.shields.io/badge/Ethers.js-2535A0?style=for-the-badge)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
+\<br clear="right"/>
 
 ---
 
-# 🚀 Featured Projects
+\<!-- ═══════════════════════ TECH STACK ═══════════════════════ -->
 
-## 💳 Payment Processing System
+## ✦ 02 — MY ENGINEERING TOOLKIT
 
-Production-ready payment processor with merchant analytics, authentication, rate limiting and PostgreSQL.
+\<div align="center">
 
-**Tech:** React • Next.js • Express • PostgreSQL • Redis
+### LANGUAGES
 
-🔗 Live Demo: https://payment-processor-dashboard.vercel.app
+\<img src="[https://skillicons.dev/icons?i=java,python,js,ts,solidity&theme=dark](https://skillicons.dev/icons?i=java,python,js,ts,solidity\&theme=dark)"/>
 
----
+### FRONTEND ENGINEERING
 
-## 🪙 CCI Coin & CCI Pay
+\<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark](https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css\&theme=dark)"/>
 
-Live Ethereum ERC-20 token ecosystem featuring QR payments, wallet management, merchant onboarding and staking.
+### BACKEND ENGINEERING
 
-**Stack:** React Native • Solidity • Node.js • PostgreSQL
+\<img src="[https://skillicons.dev/icons?i=spring,nodejs,express,fastapi,flask&theme=dark](https://skillicons.dev/icons?i=spring,nodejs,express,fastapi,flask\&theme=dark)"/>
 
----
+### DATABASES & INFRASTRUCTURE
 
-## 👥 EzRecruit
+\<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,aws&theme=dark](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,aws\&theme=dark)"/>
 
-Enterprise recruitment platform with recruiter dashboard, JWT authentication and optimized REST APIs.
+### TOOLS & DEVELOPMENT
 
-**Stack:** Spring Boot • React • MySQL
+\<img src="[https://skillicons.dev/icons?i=git,github,postman,idea,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,postman,idea,vscode\&theme=dark)"/>
 
----
+\</div>
 
-## 🎓 Blockchain Credential Verification
+**Additional technologies:** Spring Security, Spring Data JPA, React Native (Expo), React Router, Axios, Material UI, React Hook Form, JWT, Flyway, AWS RDS, Swagger/OpenAPI.
 
-Tamper-proof academic credential verification using Blockchain, IPFS and SHA-256 hashing.
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/hithalearnz/hithalearnz/output/github-snake.svg" />
-</p>
+**Core Computer Science:** OOP · Data Structures & Algorithms · DBMS · Operating Systems · Computer Networks.
 
 ---
 
-# 📈 2026 Goals
+\<!-- ═══════════════════════ EXPERIENCE ═══════════════════════ -->
 
-- ✅ Ship 5 Production Projects
-- ✅ Master React & Next.js
-- 🔄 Learn Advanced System Design
-- 🔄 Contribute to Open Source
-- 🎯 Crack Top Product Company SDE Role
+## ✦ 03 — PROFESSIONAL JOURNEY
+
+### ◈ Software Engineer — CCI
+
+`AUG 2026 — PRESENT`
+
+- Building CCI Pay mobile application features using React Native, Expo and TypeScript.
+- Developing customer wallets, merchant dashboards, PIN authentication, transaction history and QR payment workflows.
+- Integrating Node.js and PostgreSQL components supporting merchant settlements and cross-border payments.
+- Contributing to frontend/backend integration and token verification functionality.
+
+### ◈ Software Engineer Intern — Tetris Innovations
+
+`DEC 2025 — JUL 2026`
+
+- Developed Spring Boot REST APIs and CRUD operations for enterprise recruitment workflows.
+- Implemented JWT authentication and role-based authorization.
+- Integrated MySQL with AWS RDS and managed database migrations using Flyway.
+- Tested APIs using Postman and collaborated through Git-based Agile workflows.
+
+### ◈ Freelance Full-Stack Developer
+
+`SEP 2025 — NOV 2025`
+
+- Developed a full-stack ordering website using React, TypeScript, Node.js and Express.
+- Implemented product listings, cart, checkout and customer validation.
+- Integrated WhatsApp Click-to-Chat for order submission.
 
 ---
 
-# 🤝 Let's Connect
+\<!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
 
-<p align="center">
-  <a href="mailto:harshitha.v179@gmail.com">📧 Email</a> •
-  <a href="https://linkedin.com/in/harshithavk">💼 LinkedIn</a> •
-  <a href="https://github.com/hithalearnz">🌐 GitHub</a>
-</p>
+## ✦ 04 — THINGS I'VE BUILT
 
-<div align="center">
+### ⟡ 01. PayShield Gateway
 
-### ⭐ Thanks for visiting my profile!
+\<img align="right" width="110" src="[https://skillicons.dev/icons?i=spring,react,postgres,redis](https://skillicons.dev/icons?i=spring,react,postgres,redis)"/>
 
-*"Building technology that creates real-world impact."*
+**Payment Processing | Backend Engineering**
 
-</div>
+A payment processing platform with a layered backend architecture and modern dashboard.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:7C3AED&height=120&section=footer"/>
+- Spring Boot, Spring Security and Spring Data JPA.
+- JWT authentication and role-based access control.
+- React dashboards and Material UI components.
+- PostgreSQL persistence and Redis caching.
+- Docker Compose and Swagger/OpenAPI.
+
+\<br clear="right"/>
+
+### ⟡ 02. DocuVerify AI
+
+\<img align="right" width="110" src="[https://skillicons.dev/icons?i=python,fastapi,react](https://skillicons.dev/icons?i=python,fastapi,react)"/>
+
+**AI | Document Intelligence | Verification**
+
+An intelligent document verification platform combining document integrity checks and evidence-based retrieval.
+
+- FastAPI document processing services.
+- PDF extraction and SHA-256 fingerprinting.
+- React and TypeScript frontend.
+- Retrieval-Augmented Generation (RAG).
+- Page-level evidence retrieval.
+
+\<br clear="right"/>
+
+### ⟡ 03. Blockchain Academic Credential Verification
+
+\<img align="right" width="110" src="[https://skillicons.dev/icons?i=python,solidity,mongodb](https://skillicons.dev/icons?i=python,solidity,mongodb)"/>
+
+**Blockchain | Security | Digital Verification**
+
+A blockchain-based academic credential verification application.
+
+- SHA-256 document fingerprinting.
+- Solidity-based on-chain credential recording.
+- IPFS document storage.
+- MongoDB application data.
+- Verified 100+ credentials with no false positives.
+
+\<br clear="right"/>
+
+### ⟡ 04. CCI Pay
+
+\<img align="right" width="110" src="[https://skillicons.dev/icons?i=react,nodejs,postgres](https://skillicons.dev/icons?i=react,nodejs,postgres)"/>
+
+**Fintech | Mobile Engineering**
+
+A fintech mobile application supporting customer and merchant payment workflows.
+
+- Customer wallets and merchant dashboards.
+- PIN authentication and transaction history.
+- QR payment workflows and digital receipts.
+- Merchant settlement and cross-border payment integrations.
+
+\<br clear="right"/>
+
+---
+
+\<!-- ═══════════════════════ GITHUB ANALYTICS ═══════════════════════ -->
+
+## ✦ 05 — GITHUB ACTIVITY
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=hithalearnz&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=818CF8&text_color=CBD5E1&rank_icon=github](https://github-readme-stats.vercel.app/api?username=hithalearnz\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=60A5FA\&icon_color=818CF8\&text_color=CBD5E1\&rank_icon=github)"/>
+
+\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=hithalearnz&theme=tokyonight&hide_border=true&background=0D1117](https://github-readme-streak-stats.herokuapp.com/?user=hithalearnz\&theme=tokyonight\&hide_border=true\&background=0D1117)"/>
+
+\<br/>\<br/>
+
+\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=hithalearnz&bg_color=0D1117&color=60A5FA&line=818CF8&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=hithalearnz\&bg_color=0D1117\&color=60A5FA\&line=818CF8\&point=FFFFFF\&area=true\&hide_border=true)"/>
+
+\</div>
+
+---
+
+\<!-- ═══════════════════════ EDUCATION ═══════════════════════ -->
+
+## ✦ 06 — EDUCATION
+
+**Bachelor of Engineering — Computer Science & Engineering**
+
+Visvesvaraya Technological University (VTU)
+
+`2022 – 2026` | **CGPA: 8.2 / 10**
+
+---
+
+\<!-- ═══════════════════════ CURRENT FOCUS ═══════════════════════ -->
+
+## ✦ 07 — WHAT'S NEXT?
+
+| Focus Area          | Direction                             |
+| :------------------ | :------------------------------------ |
+| Backend Engineering | Scalable services & architecture      |
+| System Design       | Distributed systems                   |
+| Problem Solving     | Data Structures & Algorithms          |
+| Frontend            | Advanced React & Next.js              |
+| Open Source         | Meaningful contributions              |
+| Career              | Software Engineer — Product Companies |
+
+---
+
+\<!-- ═══════════════════════ CONNECT ═══════════════════════ -->
+
+\<div align="center">
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=2&color=0:2563EB,100:7C3AED](https://capsule-render.vercel.app/api?type=rect\&height=2\&color=0:2563EB,100:7C3AED)"/>
+
+# LET'S BUILD SOMETHING MEANINGFUL.
+
+*Always learning. Always building. Always improving.*
+
+\<br/>
+
+\<a href="mailto\:hithawork1116\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-MESSAGE%20ME-2563EB?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-MESSAGE%20ME-2563EB?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+
+\<a href="[https://www.linkedin.com/in/harshithaswe](https://www.linkedin.com/in/harshithaswe)">
+\<img src="[https://img.shields.io/badge/LINKEDIN-LET](https://img.shields.io/badge/LINKEDIN-LET)'S%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+\</a>
+
+\<br/>\<br/>
+
+**© Harshitha Venkatesh | Software Engineer**
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:090E2B,45:1D4ED8,100:7C3AED&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:090E2B,45:1D4ED8,100:7C3AED\&height=100\&section=footer)"/>
+
+\</div>
