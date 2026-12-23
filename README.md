@@ -58,7 +58,7 @@ Software Engineer based in Bengaluru, India, focused on building reliable backen
 - Implemented JWT authentication, role-based authorization, and MySQL/AWS RDS integration.
 - Managed database migrations with Flyway and validated APIs using Postman.
 
-**Frequent Full-Stack Developer** · Sep 2025–Nov 2025
+**Freelance Full-Stack Developer** · Sep 2025–Nov 2025
 
 - Built a responsive React, TypeScript, Node.js, and Express ordering platform.
 - Developed product listings, shopping cart, checkout, validation, and WhatsApp order submission.
