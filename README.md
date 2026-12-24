@@ -82,7 +82,7 @@ Software Engineer based in Bengaluru, India, focused on building reliable backen
 
 ## Currently Growing
 
-`System Design` · `Distributed Systems` · `Backend Architecture` · `Advanced React / Next.js` · `Data Structures & Algorithms` · `Open Source`
+`System Design` · `Diistributed Systems` · `Backend Architecture` · `Advanced React / Next.js` · `Data Structures & Algorithms` · `Open Source`
 
 <div align="center">
 
