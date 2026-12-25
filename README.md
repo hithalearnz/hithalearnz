@@ -3,7 +3,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&color=0:0B1020,55:0F766E,100:22C55E&text=Harshitha%20Venkatesh&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Developer&descSize=18&descAlignY=58&animation=fadeIn" />
 
-[![Email](https://img.shields.io/badge/Email-hithawork1116%40gmail.com-0F766E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hithawork1116@gmail.com)
+[![Email](https://img.shields.io/badge/Email-harshitha.v179@gmail.com%40gmail.com-0F766E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshitha.v179@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Harshitha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshithaswe)
 [![GitHub](https://img.shields.io/badge/GitHub-hithalearnz-171B21?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hithalearnz)
 
